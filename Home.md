@@ -4,11 +4,13 @@ Welcome to the BarQRCodeGenerator wiki!
 
 -(void)generateBarCodeWithString:(NSString *)string
 
-**Generate QRCODE **
+
+**Below function use for generate QRcode**
 
 -(void)generateQRCodeWithString:(NSString *)string
 
 **implement below function for resize image with your width and height**
+
 //– (UIImage *)QRresizeImage:(UIImage *)image
 withQuality:(CGInterpolationQuality)quality
 rate:(CGFloat)rate
