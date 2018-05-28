@@ -1,6 +1,7 @@
 Welcome to the BarQRCodeGenerator wiki!
 
 **Below function use for generate barcode**
+
 -(void)generateBarCodeWithString:(NSString *)string
 
 **Generate QRCODE **
